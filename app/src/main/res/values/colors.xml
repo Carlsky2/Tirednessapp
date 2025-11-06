@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="overlay">#66000000</color>
+    <color name="overlay_light">#33FFFFFF</color>
+    <color name="brand">#00BCD4</color>
+</resources>
